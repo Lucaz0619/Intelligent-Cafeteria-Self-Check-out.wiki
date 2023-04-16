@@ -1,11 +1,3 @@
 ### Table of Contents
-- [Home](https://github.com/username/repository/wiki/Home)
-- [Introduction](https://github.com/username/repository/wiki/Introduction)
-- [System Overview](https://github.com/username/repository/wiki/System-Overview)
-- [Features](https://github.com/username/repository/wiki/Features)
-- [Requirements and Installation](https://github.com/username/repository/wiki/Requirements-and-Installation)
-- [User Guide](https://github.com/username/repository/wiki/User-Guide)
-- [FAQs](https://github.com/username/repository/wiki/FAQs)
-- [Troubleshooting](https://github.com/username/repository/wiki/Troubleshooting)
-- [Contributing](https://github.com/username/repository/wiki/Contributing)
-- [License](https://github.com/username/repository/wiki/License)
+- [Home](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/Home)
+- [Introduction](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/Introduction)
