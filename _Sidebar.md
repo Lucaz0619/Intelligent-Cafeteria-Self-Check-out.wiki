@@ -5,7 +5,7 @@
 - [3. Model](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/3.-Model)
 - [4. Hardware](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/4.-Hardware)
 - [5. Unit Test](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/5.-Unit-Test)
-- [6. Furtherwork](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/6.-Furtherwork)
+- [6. Furtherwork](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/6.-Further-Work)
 - [Contacts](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/Contacts)
 
 
