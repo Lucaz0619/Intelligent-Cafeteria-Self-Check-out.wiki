@@ -1,6 +1,11 @@
 **Table of Contents**
 - [Home](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/Home)
-- [Introduction](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/Introduction)
+- [1. Introduction](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/1.-Introduction)
+- [2. Installation Guide](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/2.-Installation-Guide)
+- [3. Model](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/3.-Model)
+- [4. Hardware](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/4.-Hardware)
+- [Contacts](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/Contacts)
+
 
 **External Links**
 
