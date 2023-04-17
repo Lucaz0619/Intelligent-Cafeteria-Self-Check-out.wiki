@@ -4,6 +4,7 @@
 - [2. Installation Guide](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/2.-Installation-Guide)
 - [3. Model](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/3.-Model)
 - [4. Hardware](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/4.-Hardware)
+- [5. Hardware](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/5.-Furtherwork)
 - [Contacts](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/Contacts)
 
 
