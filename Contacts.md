@@ -8,4 +8,5 @@ This project is developed by students of MSc Robotics and AI of the University o
 - [Chengyu Chen](https://github.com/RyangeChen) 2514864C@student.gla.ac.uk
 
 ## Social Media
-[![Instagram](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/blob/mainQt/icsc/pic/vecteezy_instagram-mobile-app-logo-instagram-app-icon-ig-app-free_18757860.jpg)](https://www.instagram.com/intelligent_cafe/)
+
+[<img src="https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/blob/main/Qt/icsc/pic/vecteezy_instagram-mobile-app-logo-instagram-app-icon-ig-app-free_18757860.jpg">](https://www.instagram.com/intelligent_cafe/)
