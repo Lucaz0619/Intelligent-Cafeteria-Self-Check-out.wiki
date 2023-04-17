@@ -1,4 +1,3 @@
-## Who are we?
 This project is developed by students of MSc Robotics and AI of the University of Glasgow, please feel free to contact us if you want to contribute!
 
 ## Contributors
