@@ -9,4 +9,6 @@ Welcome to the Intelligent Cafeteria Self-Check-Out System Wiki! This comprehens
 - [2. Installation Guide](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/2.-Installation-Guide)
 - [3. Model](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/3.-Model)
 - [4. Hardware](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/4.-Hardware)
+- [5. Unit Test](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/5.-Unit-Test)
+- [6. Furtherwork](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/6.-Furtherwork)
 - [Contacts](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/Contacts)
