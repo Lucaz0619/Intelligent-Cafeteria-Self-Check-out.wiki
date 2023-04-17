@@ -4,12 +4,9 @@
 Welcome to the Intelligent Cafeteria Self-Check-Out System Wiki! This comprehensive guide will provide you with all the information you need to understand, install, and use our innovative solution for university cafeterias.
 
 ## Table of Contents
-- [Introduction](https://chat.openai.com/?model=gpt-4#introduction)
-- [System Overview](https://chat.openai.com/?model=gpt-4#system-overview)
-- [Features](https://chat.openai.com/?model=gpt-4#features)
-- [Requirements and Installation](https://chat.openai.com/?model=gpt-4#requirements-and-installation)
-- [User Guide](https://chat.openai.com/?model=gpt-4#user-guide)
-- [FAQs](https://chat.openai.com/?model=gpt-4#faqs)
-- [Troubleshooting](https://chat.openai.com/?model=gpt-4#troubleshooting)
-- [Contributing](https://chat.openai.com/?model=gpt-4#contributing)
-- [License](https://chat.openai.com/?model=gpt-4#license)
+- [Home](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/Home)
+- [1. Introduction](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/1.-Introduction)
+- [2. Installation Guide](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/2.-Installation-Guide)
+- [3. Model](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/3.-Model)
+- [4. Hardware](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/4.-Hardware)
+- [Contacts](https://github.com/Lucaz0619/Intelligent-Cafeteria-Self-Check-out/wiki/Contacts)
